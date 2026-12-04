@@ -511,8 +511,7 @@ const removeVoucher = () => {
 
 const paymentMethods = [
   { value: 'COD', label: 'Thanh toán khi nhận hàng (COD)', desc: 'Trả tiền mặt cho shipper khi nhận hàng', icon: 'bi-cash-coin', bg: '#b8e8d4', color: '#2d6a4f' },
-  { value: 'VNPAY', label: 'Thanh toán trực tuyến VNPAY', desc: 'Quét mã QR hoặc thẻ ATM/Visa', icon: 'bi-qr-code-scan', bg: '#d6c5f0', color: '#5b3a9e' },
-  { value: 'MOMO', label: 'Thanh toán MoMo', desc: 'Quét mã MoMo để thanh toán nhanh', icon: 'bi-phone', bg: '#ff8a8a', color: '#fff' },
+  { value: 'VNPAY', label: 'Thanh toán trực tuyến VNPAY', desc: 'Thanh toán bằng thẻ ATM/Visa qua cổng VNPAY', icon: 'bi-qr-code-scan', bg: '#d6c5f0', color: '#5b3a9e' },
 ]
 
 const selectedCartItems = computed(() => cartStore.items.filter(i => i.isSelected !== false))
