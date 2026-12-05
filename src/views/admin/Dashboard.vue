@@ -302,14 +302,14 @@
             </div>
           </router-link>
 
-          <!-- Hub 6: Concurrency & Stress test -->
+          <!-- Hub 6: Platform Inventory Monitoring -->
           <router-link :to="{ name: 'admin-inventory' }" class="hub-card">
             <div class="hub-icon-wrap purple">
-              <i class="bi bi-cpu"></i>
+              <i class="bi bi-boxes"></i>
             </div>
             <div class="hub-content">
-              <div class="hub-card-title">Tồn Kho & Load-Test</div>
-              <p class="hub-card-desc">Mô phỏng hàng ngàn giao dịch đồng thời để kiểm tra lock và khả năng chịu tải.</p>
+              <div class="hub-card-title">Quản Lý Tồn Kho</div>
+              <p class="hub-card-desc">Giám sát tồn kho thực tế, số lượng đang giữ chỗ và khả dụng của sản phẩm toàn sàn.</p>
             </div>
             <div class="hub-arrow">
               <i class="bi bi-arrow-right"></i>

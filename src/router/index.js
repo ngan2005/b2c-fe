@@ -125,6 +125,7 @@ const routes = [
       { path: 'users', name: 'admin-users', component: () => import('@/views/admin/Users.vue') },
       { path: 'categories', name: 'admin-categories', component: () => import('@/views/admin/CategoryView.vue') },
       { path: 'inventory', name: 'admin-inventory', component: () => import('@/views/admin/InventoryView.vue') },
+      { path: 'k6-report', name: 'admin-k6-report', component: () => import('@/views/admin/K6ReportView.vue') },
       { path: 'promotions', name: 'admin-promotions', component: () => import('@/views/admin/PromotionView.vue') },
       { path: 'orders', name: 'admin-orders', component: () => import('@/views/admin/Orders.vue') },
       { path: 'orders/:id', name: 'admin-order-detail', component: () => import('@/views/admin/OrderDetail.vue'), props: true },

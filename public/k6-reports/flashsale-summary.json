@@ -1,0 +1,91 @@
+{
+  "generatedFrom": "Grafana k6 (flashsale-20-buyers.js & flashsale-100-buyers.js)",
+  "variantId": 1,
+  "initialStock": 20,
+  "scenarios": {
+    "100": {
+      "id": "100",
+      "name": "Kịch bản 100 Buyer (Quá tải Flash Sale)",
+      "script": "B2C/loadtest/flashsale-100-buyers.js",
+      "vusMax": 15,
+      "iterations": 100,
+      "scenarioDurationSec": 37.8,
+      "httpReqs": 400,
+      "httpReqFailedCount": 80,
+      "httpReqFailedRate": 20.0,
+      "checksTotal": 300,
+      "checksSucceeded": 300,
+      "checksFailed": 0,
+      "metrics": {
+        "orders_success_201": 20,
+        "orders_out_of_stock_catalog_400": 74,
+        "orders_out_of_stock_409": 6,
+        "orders_bad_request_400": 0,
+        "orders_system_error_5xx": 0
+      },
+      "httpDurationMs": {
+        "avg": 1720,
+        "min": 283.61,
+        "med": 472.23,
+        "p90": 1160,
+        "p95": 2700,
+        "max": 31670
+      },
+      "orderDurationMs": {
+        "avg": 5579.93,
+        "min": 853,
+        "med": 1063,
+        "p90": 29476.2,
+        "p95": 30499.6,
+        "max": 31675
+      },
+      "thresholds": {
+        "http_req_duration_p95_lt_3000": true,
+        "orders_bad_request_400_eq_0": true,
+        "orders_system_error_5xx_eq_0": true
+      }
+    },
+    "20": {
+      "id": "20",
+      "name": "Kịch bản 20 Buyer (Cung = Cầu)",
+      "script": "B2C/loadtest/flashsale-20-buyers.js",
+      "vusMax": 10,
+      "iterations": 20,
+      "scenarioDurationSec": null,
+      "httpReqs": null,
+      "httpReqFailedCount": 0,
+      "httpReqFailedRate": 0.0,
+      "checksTotal": 60,
+      "checksSucceeded": 60,
+      "checksFailed": 0,
+      "metrics": {
+        "orders_success_201": 20,
+        "orders_out_of_stock_catalog_400": 0,
+        "orders_out_of_stock_409": 0,
+        "orders_bad_request_400": 0,
+        "orders_system_error_5xx": 0
+      },
+      "httpDurationMs": {
+        "avg": null,
+        "min": null,
+        "med": 10450,
+        "p90": null,
+        "p95": 19310,
+        "max": null
+      },
+      "orderDurationMs": {
+        "avg": null,
+        "min": null,
+        "med": 10450,
+        "p90": null,
+        "p95": 19310,
+        "max": null
+      },
+      "thresholds": {
+        "http_req_duration_p95_lt_3000": false,
+        "orders_bad_request_400_eq_0": true,
+        "orders_system_error_5xx_eq_0": true
+      }
+    }
+  }
+}

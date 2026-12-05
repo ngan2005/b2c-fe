@@ -236,8 +236,17 @@
               class="admin-nav-item"
               :class="{ active: route.name === 'admin-inventory' }"
             >
-              <i class="bi bi-cpu"></i>
-              <span>Tồn Kho & Load-Test</span>
+              <i class="bi bi-boxes"></i>
+              <span>Quản Lý Tồn Kho</span>
+            </router-link>
+
+            <router-link
+              :to="{ name: 'admin-k6-report' }"
+              class="admin-nav-item"
+              :class="{ active: route.name === 'admin-k6-report' }"
+            >
+              <i class="bi bi-speedometer2"></i>
+              <span>Báo Cáo Chịu Tải K6</span>
             </router-link>
 
             <router-link

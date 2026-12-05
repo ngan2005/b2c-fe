@@ -358,7 +358,7 @@ onMounted(load)
         </div>
       </div>
     </div>
-
+    
   <!-- Create / Edit Promotion Modal -->
   <div class="modal fade" id="createPromotionModal" tabindex="-1" :class="{ show: showModal }"
        :style="showModal ? 'display:block;' : ''" @click.self="showModal = false">
